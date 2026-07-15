@@ -1,0 +1,49 @@
+{
+  "name": "linearcutting",
+  "version": "1.1.0",
+  "description": "1D cut list optimiser \u2014 cut steel, timber, tube and extrusion with the least waste, fewest bars, or fewest saw setups.",
+  "keywords": [
+    "cutting stock",
+    "cut list",
+    "1d bin packing",
+    "optimiser",
+    "optimizer",
+    "steel",
+    "timber",
+    "fabrication",
+    "kerf",
+    "linear cutting"
+  ],
+  "homepage": "https://linearcutting.com",
+  "license": "MIT",
+  "author": "LinearCutting <help@linearcutting.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jack-empyreal/linearcutting-js"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test tests/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
